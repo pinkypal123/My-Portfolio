@@ -39,5 +39,6 @@ npm run build
 
 ## Links
 
+- Live Demo: [https://pinky-portfolio-fawn.vercel.app](https://pinky-portfolio-fawn.vercel.app/)
 - GitHub: [pinkypal123](https://github.com/pinkypal123)
 - LinkedIn: [Pinky Pal](https://www.linkedin.com/in/pinkypal20031999/)
