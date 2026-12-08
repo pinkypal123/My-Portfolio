@@ -1,7 +1,7 @@
 import React from 'react';
 import ReactTypingEffect from 'react-typing-effect';
 import Tilt from 'react-parallax-tilt';
-import profileImage from '../../assets/profile.jpeg';
+import profileImage from '../../assets/my-photo.jpg';
 
 const About = () => {
   return (
@@ -72,21 +72,24 @@ Full Stack Developer with 4+ years of experience building scalable and responsiv
 
         {/* Right Side */}
         <div className="md:w-1/2 flex justify-center md:justify-end">
-          <Tilt
-            className="w-48 h-48 sm:w-64 sm:h-64 md:w-[28rem] md:h-[28rem] rounded-full border-4 border-purple-700 flex items-center justify-center overflow-hidden"
-            tiltMaxAngleX={20}
-            tiltMaxAngleY={20}
-            perspective={1000}
-            scale={1.05}
-            transitionSpeed={1000}
-            gyroscope={true}
-          >
-            <img
-              src={profileImage}
-              alt="Pinky"
-              className="w-full h-full object-cover rounded-full"
-            />
-          </Tilt>
+          <div className="relative p-2 sm:p-3">
+            <div className="absolute inset-4 sm:inset-5 rounded-full bg-purple-600/35 blur-2xl" />
+            <Tilt
+              className="relative w-48 h-48 sm:w-64 sm:h-64 md:w-[28rem] md:h-[28rem] rounded-full border border-purple-400/70 bg-[#100a24] p-1.5 sm:p-2 shadow-[0_20px_70px_rgba(130,69,236,0.30)] ring-4 ring-purple-500/10 flex items-center justify-center overflow-hidden"
+              tiltMaxAngleX={12}
+              tiltMaxAngleY={12}
+              perspective={1000}
+              scale={1.04}
+              transitionSpeed={900}
+              gyroscope={true}
+            >
+              <img
+                src={profileImage}
+                alt="Pinky"
+                className="w-full h-full rounded-full object-cover object-[50%_55%] scale-90"
+              />
+            </Tilt>
+          </div>
         </div>
 
       </div>

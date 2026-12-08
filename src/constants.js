@@ -140,7 +140,7 @@ export const experiences = [
     img: freelancingLogo,
     role: "Frontend Developer",
     company: "Freelance Frontend Developer",
-    date: "August 2023 - March 2025",
+    date: "April 2025 - August 2025",
     desc: "Worked as a freelance Frontend developer, delivering custom web applications with a focus on clean UI, responsiveness, and client satisfaction.",
     skills: [
       "HTML",
