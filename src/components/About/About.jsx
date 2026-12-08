@@ -7,12 +7,12 @@ const About = () => {
   return (
     <section
       id="about"
-      className="py-4 px-[7vw] md:px-[7vw] lg:px-[20vw] font-sans mt-16 md:mt-24 lg:mt-32"
+      className="py-4 px-[7vw] lg:px-[10vw] 2xl:px-[18vw] font-sans mt-16 md:mt-24 lg:mt-32"
     >
-      <div className="flex flex-col-reverse md:flex-row justify-between items-center gap-10 md:gap-0">
+      <div className="flex flex-col-reverse xl:flex-row justify-between items-center gap-10 xl:gap-0">
 
         {/* Left Side */}
-        <div className="md:w-1/2 text-center md:text-left">
+        <div className="w-full min-w-0 xl:w-1/2 text-center md:text-left">
 
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-2 leading-tight">
             Hi, I am
@@ -53,7 +53,7 @@ const About = () => {
         />
       </h3> */}
 
-          <p className="text-base sm:text-lg md:text-lg text-gray-400 mb-10 mt-8 leading-relaxed pe-5">
+          <p className="text-base sm:text-lg md:text-lg text-gray-400 mb-10 mt-8 leading-relaxed">
 Full Stack Developer with 4+ years of experience building scalable and responsive web applications. Skilled in React.js, Next.js, TypeScript, Node.js, Express.js, and MongoDB, with expertise in frontend development, REST API development and integration, and JWT-based authentication.          </p>
 
           <a
@@ -71,11 +71,11 @@ Full Stack Developer with 4+ years of experience building scalable and responsiv
         </div>
 
         {/* Right Side */}
-        <div className="md:w-1/2 flex justify-center md:justify-end">
+        <div className="w-full xl:w-1/2 flex justify-center xl:justify-end">
           <div className="relative p-2 sm:p-3">
             <div className="absolute inset-4 sm:inset-5 rounded-full bg-purple-600/35 blur-2xl" />
             <Tilt
-              className="relative w-48 h-48 sm:w-64 sm:h-64 md:w-[28rem] md:h-[28rem] rounded-full border border-purple-400/70 bg-[#100a24] p-1.5 sm:p-2 shadow-[0_20px_70px_rgba(130,69,236,0.30)] ring-4 ring-purple-500/10 flex items-center justify-center overflow-hidden"
+              className="relative w-48 h-48 sm:w-64 sm:h-64 md:w-72 md:h-72 xl:w-[28rem] xl:h-[28rem] rounded-full border border-purple-400/70 bg-[#100a24] p-1.5 sm:p-2 shadow-[0_20px_70px_rgba(130,69,236,0.30)] ring-4 ring-purple-500/10 flex items-center justify-center overflow-hidden"
               tiltMaxAngleX={12}
               tiltMaxAngleY={12}
               perspective={1000}
