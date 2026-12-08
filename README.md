@@ -1,59 +1,43 @@
-# 🌐 Animated Portfolio Website
+# Pinky Pal - Developer Portfolio
 
-A sleek, responsive, and fully customizable **animated portfolio website** built using **React.js** and **Tailwind CSS**. This project gained **85K+ views** on [YouTube]([https://youtube.com/your-video-link](https://youtu.be/ypSc8HEurGQ?si=yI3GJCye3sAKoemW)) – loved by developers and students for its modern design and clean code.
+A modern and responsive personal portfolio showcasing my skills, professional experience, education, projects, resume, and contact details.
 
-## 🚀 Live Demo
+## Tech Stack
 
-🔗 [View Portfolio Live](https://tarunkaushik.vercel.app/)
+- React.js
+- Vite
+- Tailwind CSS
+- JavaScript
+- TypeScript
+- Node.js
+- Express.js
+- MongoDB
+- EmailJS
 
-## 🛠️ Tech Stack
+## Features
 
-- ⚛️ React.js
-- 🎨 Tailwind CSS
-- 💾 Vercel(for deployment)
+- Fully responsive design
+- Modern dark theme
+- Animated typing effect
+- Skills and experience sections
+- Featured projects showcase
+- Downloadable resume
+- Functional contact form
 
-## 📁 Features
-
-- Responsive design for all screen sizes 📱💻
-- Smooth scroll and animation effects ✨
-- Clean and modular React components 🧩
-- Easy to customize with Tailwind utility classes 🎯
-- Professional sections: About, Skills, Projects, Contact, etc. 👨‍💻
-
-
-## 🧑‍💻 How to Use
-
-### 1. Clone the Repo
-
-```bash
-git clone [https://github.com/codingmastr/Tarun-s-Portfolio.git]
-cd your-repo-name
-````
-
-### 2. Install Dependencies
+## Run Locally
 
 ```bash
 npm install
+npm run dev
 ```
 
-### 3. Run the App
-
-```bash
-npm start
-```
-
-### 4. Build for Production
+## Build
 
 ```bash
 npm run build
 ```
 
-## 📹 YouTube Tutorial
+## Links
 
-Watch the full build on YouTube:
-📺 [React Portfolio Website - 85K+ Views](https://youtu.be/ypSc8HEurGQ?si=winjJhc9qzNrCqLD)
-
-## 🌟 Credits
-
-This project was created with ❤️ by [Tarun Kaushik](https://tarunkaushik.vercel.app/).
-If you like it, feel free to ⭐ this repository and share!
+- GitHub: [pinkypal123](https://github.com/pinkypal123)
+- LinkedIn: [Pinky Pal](https://www.linkedin.com/in/pinkypal20031999/)
